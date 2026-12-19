@@ -23,3 +23,8 @@ Tài liệu và bài tập môn **New Technology in Application Development**.
 
 - [Bài tập DynamoDB and RDS](document/04-exercises-dynamodb-and-rds.md)
 - [DynamoDB and RDS](document/04-dynamodb-and-rds.md)
+
+### Node.js
+
+- [Bài tập Node.js](document/05-exercises-nodejs.md)
+- [Node.js](document/05-nodejs.md)
