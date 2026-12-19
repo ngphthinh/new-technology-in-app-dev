@@ -18,3 +18,8 @@ Tài liệu và bài tập môn **New Technology in Application Development**.
 
 - [Bài tập Big Data](document/03-bai-tap-big-data.md)
 - [Big Data](document/03-big-data.md)
+
+### DynamoDB and RDS
+
+- [Bài tập DynamoDB and RDS](document/04-exercises-dynamodb-and-rds.md)
+- [DynamoDB and RDS](document/04-dynamodb-and-rds.md)
